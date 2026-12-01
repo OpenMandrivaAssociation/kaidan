@@ -3,8 +3,8 @@
 %global __requires_exclude ^qml\\(org\\.freedesktop\\.gstreamer\\.Qt6GLVideoItem\\)$
 
 Name:		kaidan
-Version:	0.16.0
-Release:	3
+Version:	0.17.0
+Release:	1
 Summary:	XMPP based messenger for Plasma Mobile
 Url:		https://www.kaidan.im
 Source0:	https://invent.kde.org/network/kaidan/-/archive/v%{version}/kaidan-v%{version}.tar.bz2
